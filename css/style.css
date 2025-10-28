@@ -1,0 +1,20 @@
+.navbar-brand img{
+    height: 50px;
+    width: 80px;
+}
+
+.sliderb img{
+    height: 600px;
+}
+
+.carousel-inner img{
+    height: 500px;
+    width: 1320px;
+}
+
+.apon{
+    margin-left: 510px;
+    font-size: 54px;
+    font-weight: bold;
+    
+}
